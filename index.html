@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VIỆT NAM 90s – Không gian ký ức &amp; văn hóa đường phố</title>
+<meta name="claude:search" content="Trang tương tác toàn cảnh một con phố Việt Nam thập niên 90, vẽ tay bằng SVG theo phong cách màu nước và hoạt hình Ghibli. Kéo, cuộn hoặc bấm vào 14 cửa tiệm (phở, tạp hóa, cà phê, tiệm may, băng nhạc, điện tử 4 nút...) để xem câu chuyện, giá cả ngày xưa và thử nút hành động có âm thanh. Đổi giờ sáng, chiều, đêm và bật mưa. Còn gọi là phố cổ Hà Nội, Sài Gòn xưa, hoài niệm 90s.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Be+Vietnam+Pro:wght@400;500;600;700&family=Caveat:wght@600&family=Chonburi&family=Lobster&family=Oswald:wght@500;700&family=Playfair+Display:ital,wght@0,700;0,900;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="stage">
+  <div id="world"><svg id="svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 4800 900" width="4800" height="900" role="img" aria-label="Phố Việt Nam thập niên 90"></svg></div>
+  <canvas class="cv" id="cv_shade"></canvas>
+  <canvas class="cv" id="cv_dapple"></canvas>
+  <canvas class="cv" id="cv_glow"></canvas>
+  <canvas class="cv" id="cv_rain"></canvas>
+</div>
+<div id="grain"></div><div id="vig"></div><div id="flash"></div><div id="tilt"></div>
+
+<header id="brand"><h1>VIỆT NAM <em>90s</em></h1><p>Không gian ký ức &amp; văn hóa đường phố</p></header>
+
+<nav id="controls" aria-label="Điều khiển">
+  <div class="seg" role="group" aria-label="Thời gian trong ngày">
+    <button data-tod="day" aria-pressed="true">☀️ Sáng nắng</button>
+    <button data-tod="dusk" aria-pressed="false">🌅 Chiều</button>
+    <button data-tod="night" aria-pressed="false">🌙 Đêm</button>
+  </div>
+  <button class="pill" id="rainBtn" aria-pressed="false">🌧️ Trời mưa</button>
+  <button class="pill" id="sndBtn" aria-pressed="false">🔊 Âm thanh 90s</button>
+  <button class="pill" id="d3Btn" aria-pressed="true">🧊 Chiều sâu 3D</button>
+  <button class="pill" id="resetBtn">🔍 Toàn cảnh</button>
+</nav>
+<div id="hint">Kéo để lướt phố · Cuộn chuột · ← → · Bấm vào cửa tiệm để ghé thăm</div>
+
+<aside id="card" role="dialog" aria-label="Giới thiệu cửa tiệm"><button class="x" id="cardX" aria-label="Đóng">✕</button><div class="paper" id="paper"></div></aside>
+<div id="toasts" aria-live="polite"></div>
+
+<nav id="streetmap" aria-label="Bản đồ phố">
+  <div id="track" title="Vị trí trên phố"><div id="thumb"></div></div>
+  <div id="pills"></div>
+</nav>
+
+<script src="data.js"></script>
+<script src="art-core.js"></script>
+<script src="art-people.js"></script>
+<script src="shops-a.js"></script>
+<script src="shops-b.js"></script>
+<script src="people2.js"></script>
+<script src="world.js"></script>
+<script src="life.js"></script>
+<script src="fx.js"></script>
+<script src="audio.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
